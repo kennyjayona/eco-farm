@@ -1,0 +1,115 @@
+# Dependencies
+/vendor/
+/node_modules/
+composer.phar
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Logs and debugging
+/logs/*.log
+*.log
+error.log
+debug.log
+
+# Uploads and user-generated content
+/uploads/*
+!/uploads/.gitkeep
+/uploads/images/*
+/uploads/documents/*
+/uploads/exports/*
+
+# Data and temporary files
+/data/temp/
+/data/cache/
+/data/exports/
+/data/backups/
+*.tmp
+*.temp
+
+# Environment and sensitive config files
+config/database.php
+config/secrets.php
+.env
+.env.local
+.env.production
+.htaccess
+
+# Camera and sensor data
+/data/camera_records_backup.json
+/data/sensor_readings/
+/data/camera_snapshots/
+
+# Export files (generated reports)
+exports/
+*.csv
+*.pdf
+*.xlsx
+
+# Test and debug files
+test_*.php
+debug_*.php
+minimal_*.php
+clean_*.php
+*_test.php
+
+# Cache and session files
+/cache/
+/sessions/
+/tmp/
+
+# Backup files
+*.bak
+*.backup
+*~
+*.orig
+
+# PHP specific
+*.php~
+.phpunit.result.cache
+
+# Python specific (for YOLO detection)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# YOLO/ML model files (keep best.pt but ignore training outputs)
+runs/
+weights/
+*.weights
+yolov*.pt
+!best.pt
+
+# Kiro IDE files (keep specs but ignore temp files)
+.kiro/temp/
+.kiro/cache/
